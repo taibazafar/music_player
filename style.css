@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #111827;
+}
+
+.player {
+    width: 360px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: #1f2937;
+
+    color: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.player h1 {
+    margin-bottom: 25px;
+}
+
+.album {
+    width: 180px;
+
+    height: 180px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    font-size: 70px;
+
+    margin-bottom: 20px;
+}
+
+.player h2 {
+    margin-bottom: 5px;
+}
+
+#artist {
+    color: #cbd5e1;
+
+    margin-bottom: 25px;
+}
+
+#progress {
+    width: 100%;
+
+    cursor: pointer;
+}
+
+.time {
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 13px;
+
+    color: #cbd5e1;
+
+    margin-top: 5px;
+}
+
+.controls {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 25px 0;
+}
+
+.controls button {
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.controls button:hover {
+    transform: scale(1.08);
+}
+
+.volume {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.volume input {
+    flex: 1;
+}
